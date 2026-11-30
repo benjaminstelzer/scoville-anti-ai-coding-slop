@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Shorter description and clearer texts
+
+The description is shorter, because Codex shows a model only about its first 246 characters. What it said about UI and Plan now stands in the Skill. The README states the latest review measurement: Claude Opus 5.5 found 15 of 18 defects with Code and 11 without, `gpt-6.2-sol` 11 to 12 and 10.
+
 ## 2026-11-30 - Clear Prose in the list of Scoville Skills
 
 The list of the other Scoville Skills now names Clear Prose, the new Skill for German and English prose.
@@ -16,13 +20,13 @@ I rewrote the README. It now says what the Skill does, how to call it, what it n
 
 The rule against safeguards for a use nobody described no longer lists three such uses: a second writer at the same moment, a second open window, another process on the same data. They came from the runs that measured the rule, where sessions had assumed such uses unasked; the tasks did not name them. The rule still says that such a use is a question for the user, named in the report, and neither a mechanism to build nor a defect to report. Its effect was measured with the list and not again without it.
 
-The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
+The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it already did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
 
 ## 2026-11-21 - Edited tests are named; the size checker works in a Windows sandbox
 
 Naming an edit to an existing check or test, with its reason, is now a sentence of its own. It stood at the end of the sentence that says when such a test may change, and in two runs in Codex one model made an existing test stricter without naming the edit. In two later runs on the same tasks the model edited no existing test, so the new sentence is not shown to work.
 
-The size checker gives a complete file its final name by rename on Windows. Codex's Windows sandbox refuses hard links in the project and in a temporary folder a helper creates, so saving a complete output as a file failed there. On Windows rename refuses an existing name, as the hard link does elsewhere. Checked inside that sandbox: the file is saved, and a second file under the same name is refused.
+The size checker gives a complete file its final name by rename on Windows. Codex's Windows sandbox refuses hard links in the project and in a temporary folder a helper creates, so saving a complete output as a file failed there. On Windows, a rename fails when the target name already exists, just as creating the hard link does elsewhere. I checked it inside that sandbox: the file is saved, and a second file under the same name is refused.
 
 ## 2026-11-21 - Existing files and project checks stay intact
 

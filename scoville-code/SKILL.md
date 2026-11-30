@@ -1,6 +1,6 @@
 ---
 name: scoville-code
-description: Implement, debug, diagnose and review code with focused checks. Use for new tools or projects, behavior changes, failures, refactors, code reviews and engineering plans. Scoville UI owns interface-only work when active. Use both for work that also affects backend behavior or a contract consumed by other code. Use Plan for its native records. Excludes conceptual questions unrelated to a codebase.
+description: "Implement, debug, diagnose and review code with focused checks. Use for new tools or projects, behavior changes, failures, refactors, code reviews and engineering plans. Not for conceptual questions unrelated to a codebase."
 compatibility: "Agent Skills host with references/ and the project's shell build, test and check commands. Version control optional. No network required. Developed for Codex and Claude Code. Python 3.11+ and the bundled text-size checker are required for output capture, size checks and delivery as a file."
 ---
 
@@ -11,6 +11,10 @@ application could do before, and verify the result and the guarantees the
 system depends on.
 
 ## Scope and permissions
+
+Scoville UI owns interface-only work when it is active. Use both Skills for work
+that also affects backend behavior or a contract consumed by other code. Plan
+owns its native records.
 
 If the user explicitly excludes this Skill, leave it out: do not read its
 references, run its tools or base a change or statement on it. Continue other
