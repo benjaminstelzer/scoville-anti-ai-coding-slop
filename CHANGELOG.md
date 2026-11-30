@@ -18,11 +18,11 @@ I rewrote the README. It now says what the Skill does, how to call it, what it n
 
 ## 2026-11-23 - The rule against unrequested safeguards names no scenarios
 
-The rule against safeguards for a use nobody described no longer lists three such uses: a second writer at the same moment, a second open window, another process on the same data. They came from the runs that measured the rule, where sessions had assumed such uses unasked; the tasks did not name them. The rule still says that such a use is a question for the user, named in the report, and neither a mechanism to build nor a defect to report. Its effect was measured with the list and not again without it.
+The rule against safeguards for a use nobody described no longer lists three such uses: a second writer at the same moment, a second open window, another process on the same data. They came from the runs that measured the rule, where sessions had assumed such uses unasked. The tasks did not name them. The rule still says that such a use is a question for the user, named in the report, and neither a mechanism to build nor a defect to report. Its effect was measured with the list and not again without it.
 
 The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it already did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
 
-## 2026-11-21 - Edited tests are named; the size checker works in a Windows sandbox
+## 2026-11-21 - Edited tests are named, the size checker works in a Windows sandbox
 
 Naming an edit to an existing check or test, with its reason, is now a sentence of its own. It stood at the end of the sentence that says when such a test may change, and in two runs in Codex one model made an existing test stricter without naming the edit. In two later runs on the same tasks the model edited no existing test, so the new sentence is not shown to work.
 
@@ -30,11 +30,11 @@ The size checker gives a complete file its final name by rename on Windows. Code
 
 ## 2026-11-21 - Existing files and project checks stay intact
 
-Every byte outside what the complete result needs stays as it was, line endings and encoding included. To look at or test the state before a change, the agent uses a copy, such as the project copied with the change reversed or the output of `git show` saved in a temporary folder, and does not stash, reset, check out or restore files in the working tree. A project check or test that passed before the change still passes after it; it is changed or removed only where the request changes or removes the guarantee it tests, or to keep testing that guarantee another way, and the report names the edit and its reason.
+Every byte outside what the complete result needs stays as it was, line endings and encoding included. To look at or test the state before a change, the agent uses a copy, such as the project copied with the change reversed or the output of `git show` saved in a temporary folder, and does not stash, reset, check out or restore files in the working tree. A project check or test that passed before the change still passes after it. It is changed or removed only where the request changes or removes the guarantee it tests, or to keep testing that guarantee another way, and the report names the edit and its reason.
 
-In my tests one model converted whole files from LF to CRLF, through `git stash` under `core.autocrlf=true` and through scripts that rewrote files, and `git diff` hid it. Another replaced an assertion of a project check to fit its own change without reporting it. Both happened in implementation runs with UI. A first wording that only named the cause changed neither; a wording that names what to do stopped both in one run per model on that case. The rule is a short part of its own that Code and UI both always load.
+In my tests one model converted whole files from LF to CRLF, through `git stash` under `core.autocrlf=true` and through scripts that rewrote files, and `git diff` hid it. Another replaced an assertion of a project check to fit its own change without reporting it. Both happened in implementation runs with UI. A first wording that only named the cause changed neither. A wording that names what to do stopped both in one run per model on that case. The rule is a short part of its own that Code and UI both always load.
 
-On 2026-11-17 I removed a paragraph on line endings from this Skill because one model converted files more often with it than without. That paragraph described Git's conversion notice; this rule says how to look at an earlier state instead. With Code loaded and this wording, six runs on a small project converted no file and used no stash: four with one model, two with the other. In one of them the model rewrote an existing test to check the same error more strictly and did not name the edit in its report.
+On 2026-11-17 I removed a paragraph on line endings from this Skill because one model converted files more often with it than without. That paragraph described Git's conversion notice. This rule says how to look at an earlier state instead. With Code loaded and this wording, six runs on a small project converted no file and used no stash: four with one model, two with the other. In one of them the model rewrote an existing test to check the same error more strictly and did not name the edit in its report.
 
 ## 2026-11-20 - Lean Plan
 
