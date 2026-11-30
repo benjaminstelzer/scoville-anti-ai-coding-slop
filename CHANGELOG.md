@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Clear Prose in the list of Scoville Skills
+
+The list of the other Scoville Skills now names Clear Prose, the new Skill for German and English prose.
+
 ## 2026-11-24 - The test result names both models
 
 The README states the test result in one sentence for Claude Opus 5.5 and Sol. Since yesterday it had named only Opus.

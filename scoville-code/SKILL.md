@@ -101,6 +101,7 @@ Family owners, in suite order:
 - `scoville-handoff`: active-work transfer.
 - `scoville-project-context-cleanup`: requested project-rule and index wording, information quality and structure.
 - `scoville-skillwriter`: Skill and reusable prompt wording for frontier models.
+- `scoville-clear-prose`: German and English prose that a reader follows on the first reading.
 
 ## 1. Understand the request and the path it touches
 
