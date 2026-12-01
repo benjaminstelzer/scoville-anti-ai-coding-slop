@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - README checked against Clear Prose
+
+The convention files are explained once, under Configuration, and the introduction says who does what. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.
+
 ## 2026-11-30 - Shorter description and clearer texts
 
 The description is shorter, because Codex shows a model only about its first 246 characters. What it said about UI and Plan now stands in the Skill. The README states the latest review measurement: Claude Opus 5.5 found 15 of 18 defects with Code and 11 without, `gpt-6.2-sol` 11 to 12 and 10.

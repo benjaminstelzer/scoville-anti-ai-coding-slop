@@ -2,8 +2,8 @@
 
 Passing tests are useful. Passing tests for the wrong behavior, rather less so.
 Scoville Code keeps implementation, debugging and review tied to the result you
-asked for: find the cause, work with the existing architecture and check what
-actually changed.
+asked for. The agent finds the cause, works with the existing architecture and
+checks what actually changed.
 
 Scoville measures chili heat. Code aims for sharper reasoning before a small
 fix acquires its own framework.
@@ -14,10 +14,10 @@ fix acquires its own framework.
   function that does the job, the module it belongs in and the way the project
   builds that kind of thing. It doesn't add a second implementation beside
   the one that works.
-- It starts from the simplest approach that solves the request. A safeguard,
-  an abstraction or a test needs a real case in this application - a local
+- It starts from the simplest approach that solves the request. A safeguard, an
+  abstraction or a test needs a situation in this application that calls for it - a local
   script is not hardened like a payment service.
-- It names the test that proves the request and reports it by name. A bug is
+- It picks the test that proves the requested behavior and reports that test by name. A bug is
   confirmed before it is fixed and then covered by a passing test. Behavior
   whose failure would charge a wrong amount, grant access, lose data or open
   a security hole also gets a test that is seen failing first. "All tests
@@ -48,11 +48,6 @@ Use Scoville Code to fix the failing checkout total when a coupon and free shipp
 Use Scoville Code to add CSV export to the orders page. Follow the existing structure and verify the exported fields and values against a representative local test order.
 ```
 
-In a brand-new project, Code falls back on its
-[project conventions](scoville-code/references/project-conventions.md) for
-anything your instructions leave open. Existing projects keep their
-organization.
-
 ## Install
 
 Works in Codex and Claude Code. It needs a shell for the project's checks and
@@ -78,8 +73,10 @@ that is. This Skill works on its own. The other Scoville Skills are in the
 
 ## Configuration
 
-You can edit the bundled [conventions](scoville-code/references/project-conventions.md),
-but the next update may overwrite them. To keep your own:
+In a brand-new project, Code falls back on its bundled [project conventions](scoville-code/references/project-conventions.md)
+for anything your instructions leave open. Existing projects keep their
+organization. You can edit these conventions, but the next update may
+overwrite them. To keep your own:
 
 1. Create a Markdown file outside the Skill installation.
 2. Reference it from your global or project

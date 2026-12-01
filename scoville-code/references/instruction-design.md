@@ -1,7 +1,7 @@
 # Agent instruction design
 
 Write reusable instructions and agent-facing prompts for Claude Opus 5.5,
-Claude Fable 5.1+, GPT-6.1 Sol+ and GPT Astra 6+ unless the request or
+Claude Fable 5.1+, GPT-6.1 Sol+ and GPT-6 Astra+ unless the request or
 project names other target models. Give them what they lack and constrain only what must not vary. Mark
 provider-specific advice. These writing rules grant no task permissions.
 
